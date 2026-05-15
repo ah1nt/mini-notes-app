@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "permissions": ["tools.invoke", "storage.read", "storage.write"],
+  "required_executas": [
+    {
+      "tool_id": "tool-local-mini-notes-summary",
+      "min_version": "1.0.0"
+    }
+  ],
+  "ui": {
+    "bundle": {
+      "format": "static-spa",
+      "entry": "index.html"
+    },
+    "views": [
+      {
+        "name": "main",
+        "title": "Mini Notes App",
+        "default": true,
+        "min_size": { "w": 360, "h": 520 },
+        "default_size": { "w": 520, "h": 720 },
+        "max_size": { "w": 920, "h": 980 },
+        "icon": "icon.svg"
+      }
+    ],
+    "host_api": {
+      "tools": ["tool-local-mini-notes-summary"],
+      "storage": ["get", "set"],
+      "window": ["set_title"]
+    }
+  }
+}

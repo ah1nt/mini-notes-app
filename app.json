@@ -1,0 +1,6 @@
+{
+  "slug": "mini-notes-app",
+  "name": "Mini Notes App",
+  "category": "productivity",
+  "summary": "一个用于演示 Anna 本地 harness、UI bundle 与 Executa tool 联动的最小笔记应用。"
+}

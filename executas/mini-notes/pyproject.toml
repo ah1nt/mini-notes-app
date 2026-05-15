@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tool-local-mini-notes-summary"
+version = "1.0.0"
+description = "Local Executa tool for the Mini Notes App"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+"tool-local-mini-notes-summary" = "mini_notes_executa.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mini_notes_executa"]
