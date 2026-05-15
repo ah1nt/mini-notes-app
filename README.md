@@ -22,8 +22,8 @@
 ├── bundle/                        # 由 Vite 构建生成的 static-spa
 ├── executas/
 │   └── mini-notes/                # 本地 Executa tool（Python）
-├── src/                           # React 前端源码
-└── .trae/documents/               # PRD 与技术方案文档
+└──src/                           # React 前端源码
+
 ```
 
 ## 安装依赖
